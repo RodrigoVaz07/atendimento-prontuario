@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: prontuario-db
+    environment:
+      POSTGRES_DB: BASEHOSPITALAR
+      POSTGRES_USER: sa
+      POSTGRES_PASSWORD: 123
+    ports:
+      - "5432:5432"
+    volumes:
+      - volume-rodrigo:/var/lib/postgresql/data
+
+volumes:
+  volume-rodrigo:
